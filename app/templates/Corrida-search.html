@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>Search results</h1>
+<p><b>Search expression</b>: "{{ search.expr }}"</p>
+<p>
+<ul>
+  {% for r in corrida %}
+  <li>
+    <a href="/corrida/{{r.data}}">{{ r.data }}</a>
+  </li>
+  {% endfor %}
+</ul>
+</p>
+{% endblock %}

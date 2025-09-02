@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>Corrida</h1>
+<table>
+  <tr>
+    <th>
+      <b>Corrida_Id</b>
+    </th>
+    <th>
+      <b>Data</b>
+    </th>
+  </tr>
+  {% for r in Corrida %}
+  <tr>
+    <td>
+      <a href="/Corrida/{{ r.data}}">{{ r.data }}</a>
+    </td>
+    <td>
+      {{ r.data }}
+    </td>
+  </tr>
+  {% endfor %}
+</table>
+{% endblock %}

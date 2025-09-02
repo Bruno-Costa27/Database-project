@@ -1,0 +1,36 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>MotorSport Database</h1>
+
+
+<h2>Informações gerais</h2>
+<table>
+<tr>
+  <th>Tabelas</th>
+  <th>Count</th>
+</tr>
+<tr>
+  <td>Pilotos</td>
+  <td>{{ stats.pilotos }}</td>
+</tr>
+<tr>
+  <td>Equipas</td>
+  <td>{{ stats.equipas }}</td>
+</tr>
+<tr>
+  <td>Campeonato</td>
+  <td>{{ stats.campeonato }}</td>
+</tr>
+<tr>
+  <td>Corrida</td>
+  <td>{{ stats.corrida }}</td>
+</tr>
+<tr>
+  <td>Circuito</td>
+  <td>{{ stats.circuito}}</td>
+</tr>
+</table>
+
+
+
+{% endblock %}

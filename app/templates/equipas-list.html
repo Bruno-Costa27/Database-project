@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>Equipas</h1>
+<table>
+  <tr>
+    <th>
+      <b>Nome</b>
+    </th>
+  </tr>
+  {% for e in Equipas %}
+  <tr>
+    <td>
+      <a href="/equipas/{{ e.nome}}">{{ e.Nome}}</a>
+    </td>
+  </tr>
+  {% endfor %}
+</table>
+{% endblock %}
